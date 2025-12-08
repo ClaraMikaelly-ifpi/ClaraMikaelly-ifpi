@@ -1,27 +1,21 @@
-- 👋 Hi, I’m @ClaraLiss
-# Bem-vindo ao meu espaço digital! 🚀
+# 👋 Hi, I’m @ClaraLiss  
+## Welcome to my digital corner 🌸✨
 
-## Sobre mim
+### About Me
 
-👋 Olá! Eu sou a Clara, um entusiasta da tecnologia e da inovação. 
-- 🌱 Estou me aprofundando em IOT e Games.
-- 💬 Adoro compartilhar e adquirir conhecimentos!
-- 🎮 Apaixonada por qualquer coisa diferente do habitual.
-- 🎤 Sempre pronto para um bom bate-papo!
+Hello! I’m Clara, weaving my curiosity through circuits, code, and creation.
 
-## Minhas Inspirações
-
-> "A vida é um processo de aprendizagem contínuo. Não tenha medo de cometer erros." - RM
-
-> "O significado da vida é que ela termina." - Franz Kafka
+- 🌱 Exploring the subtle dance between IoT and Games.  
+- 💬 Drawn to spaces where ideas blossom and knowledge flows.  
+- 🎮 Forever enchanted by the unusual, the experimental, the beautifully odd.  
+- 🎤 Always open to conversations that wander beyond the expected.  
 
 ---
+### My Inspirations
 
+> “Life is an endless journey of learning. Let the mistakes bloom; they’re part of the path.” — RM  
 
-_Agradeço por dar uma passada por aqui!_
-
----
-
+> “Life’s meaning lives in its finiteness.” — Franz Kafka  
 
 <!---
 ClaraMikaelly-ifpi/ClaraMikaelly-ifpi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
