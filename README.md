@@ -1,23 +1,30 @@
-# 👋 Hi, I’m @ClaraLiss  
-## Welcome to my digital corner 🌸✨
+# 👋 Olá, eu sou a Clara!
+## Bem-vinda ao meu cantinho digital 🌸✨
 
-### About Me
+### Sobre mim
 
-Hello! I’m Clara, weaving my curiosity through circuits, code, and creation.
+Sou estudante de Análise e Desenvolvimento de Sistemas no Instituto Federal do Piauí (IFPI) e estou construindo minha trajetória na área de Inteligência Artificial.
 
-- 🌱 Exploring the subtle dance between IoT and Games.  
-- 💬 Drawn to spaces where ideas blossom and knowledge flows.  
-- 🎮 Forever enchanted by the unusual, the experimental, the beautifully odd.  
-- 🎤 Always open to conversations that wander beyond the expected.  
+- 🌱 Estudando: Inteligência Artificial, Python e banco de dados
+- 🤖 Interesse em agentes de IA, engenharia de prompts, automação de fluxos e testes de qualidade
+- 🎯 Objetivo: estágio em desenvolvimento com foco em IA
+- 📍 Teresina – PI
 
 ---
-### My Inspirations
 
-> “Life is an endless journey of learning. Let the mistakes bloom; they’re part of the path.” — RM  
+### Projetos em destaque
 
-> “Life’s meaning lives in its finiteness.” — Franz Kafka  
+- 🔊 [Sons que Guiam (TatuAI)](https://github.com/ClaraMikaelly-ifpi/sons-que-guiam) — pulseira com TinyML que detecta sons de emergência e alerta pessoas surdas ou com deficiência auditiva por luz e vibração.
 
-<!---
-ClaraMikaelly-ifpi/ClaraMikaelly-ifpi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+---
+
+### Experiência
+
+- Monitora de Pensamento Computacional
+- Atuação administrativa em compras, gestão e controle de estoque
+
+---
+
+### Minhas inspirações
+
+> “A vida é uma jornada infinita de aprendizado. Deixe os erros florescerem; eles fazem parte do caminho.” — RM
